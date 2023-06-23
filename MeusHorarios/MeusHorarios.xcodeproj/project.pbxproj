@@ -72,7 +72,7 @@
 		E20F80CA25DEF18000F03F56 = {
 			isa = PBXGroup;
 			children = (
-				E20F80D525DEF18000F03F56 /* MeuHorario */,
+				E20F80D525DEF18000F03F56 /* MeusHorarios */,
 				E20F80D425DEF18000F03F56 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -85,7 +85,7 @@
 			name = Products;
 			sourceTree = "<group>";
 		};
-		E20F80D525DEF18000F03F56 /* MeuHorario */ = {
+		E20F80D525DEF18000F03F56 /* MeusHorarios */ = {
 			isa = PBXGroup;
 			children = (
 				9697215225E969A00016F4A7 /* API */,
@@ -98,7 +98,7 @@
 				E20F80E125DEF18300F03F56 /* LaunchScreen.storyboard */,
 				E20F80E425DEF18300F03F56 /* Info.plist */,
 			);
-			path = MeuHorario;
+			path = MeusHorarios;
 			sourceTree = "<group>";
 		};
 		E23A587D25E9783E000C9E49 /* Extensions */ = {
@@ -372,7 +372,7 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				DEVELOPMENT_TEAM = 92FPV96TF2;
-				INFOPLIST_FILE = MeuHorario/Info.plist;
+				INFOPLIST_FILE = MeusHorarios/Info.plist;
 				IPHONEOS_DEPLOYMENT_TARGET = 14.2;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
@@ -393,7 +393,7 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				DEVELOPMENT_TEAM = 92FPV96TF2;
-				INFOPLIST_FILE = MeuHorario/Info.plist;
+				INFOPLIST_FILE = MeusHorarios/Info.plist;
 				IPHONEOS_DEPLOYMENT_TARGET = 14.2;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
