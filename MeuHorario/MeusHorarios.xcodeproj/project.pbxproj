@@ -32,7 +32,7 @@
 		9697215A25E96A910016F4A7 /* ContentViewAulas.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentViewAulas.swift; sourceTree = "<group>"; };
 		B6253C9325E5927100D9C153 /* DiaCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DiaCell.swift; sourceTree = "<group>"; };
 		B6253C9725E5A21300D9C153 /* Extensions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Extensions.swift; sourceTree = "<group>"; };
-		E20F80D325DEF18000F03F56 /* MeuHorario.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MeuHorario.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		E20F80D325DEF18000F03F56 /* MeusHorarios.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MeusHorarios.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		E20F80D625DEF18000F03F56 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
 		E20F80D825DEF18000F03F56 /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
 		E20F80DA25DEF18000F03F56 /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; usesTabs = 0; };
@@ -80,7 +80,7 @@
 		E20F80D425DEF18000F03F56 /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				E20F80D325DEF18000F03F56 /* MeuHorario.app */,
+				E20F80D325DEF18000F03F56 /* MeusHorarios.app */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -143,9 +143,9 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		E20F80D225DEF18000F03F56 /* MeuHorario */ = {
+		E20F80D225DEF18000F03F56 /* MeusHorarios */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = E20F80E725DEF18300F03F56 /* Build configuration list for PBXNativeTarget "MeuHorario" */;
+			buildConfigurationList = E20F80E725DEF18300F03F56 /* Build configuration list for PBXNativeTarget "MeusHorarios" */;
 			buildPhases = (
 				E20F80CF25DEF18000F03F56 /* Sources */,
 				E20F80D025DEF18000F03F56 /* Frameworks */,
@@ -155,9 +155,9 @@
 			);
 			dependencies = (
 			);
-			name = MeuHorario;
+			name = MeusHorarios;
 			productName = MeuHorario;
-			productReference = E20F80D325DEF18000F03F56 /* MeuHorario.app */;
+			productReference = E20F80D325DEF18000F03F56 /* MeusHorarios.app */;
 			productType = "com.apple.product-type.application";
 		};
 /* End PBXNativeTarget section */
@@ -174,7 +174,7 @@
 					};
 				};
 			};
-			buildConfigurationList = E20F80CE25DEF18000F03F56 /* Build configuration list for PBXProject "MeuHorario" */;
+			buildConfigurationList = E20F80CE25DEF18000F03F56 /* Build configuration list for PBXProject "MeusHorarios" */;
 			compatibilityVersion = "Xcode 9.3";
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
@@ -187,7 +187,7 @@
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				E20F80D225DEF18000F03F56 /* MeuHorario */,
+				E20F80D225DEF18000F03F56 /* MeusHorarios */,
 			);
 		};
 /* End PBXProject section */
@@ -410,7 +410,7 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		E20F80CE25DEF18000F03F56 /* Build configuration list for PBXProject "MeuHorario" */ = {
+		E20F80CE25DEF18000F03F56 /* Build configuration list for PBXProject "MeusHorarios" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				E20F80E525DEF18300F03F56 /* Debug */,
@@ -419,7 +419,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		E20F80E725DEF18300F03F56 /* Build configuration list for PBXNativeTarget "MeuHorario" */ = {
+		E20F80E725DEF18300F03F56 /* Build configuration list for PBXNativeTarget "MeusHorarios" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				E20F80E825DEF18300F03F56 /* Debug */,
