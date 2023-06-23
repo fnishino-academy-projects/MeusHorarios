@@ -7,14 +7,15 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		9697215425E969AC0016F4A7 /* Model.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9697215325E969AC0016F4A7 /* Model.swift */; };
+		47E9E55B2A4643E5009F49C6 /* Aulas.swift in Sources */ = {isa = PBXBuildFile; fileRef = 47E9E55A2A4643E5009F49C6 /* Aulas.swift */; };
+		9697215425E969AC0016F4A7 /* Curso.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9697215325E969AC0016F4A7 /* Curso.swift */; };
 		9697215825E969D40016F4A7 /* ContentViewCursos.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9697215725E969D40016F4A7 /* ContentViewCursos.swift */; };
 		9697215B25E96A910016F4A7 /* ContentViewAulas.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9697215A25E96A910016F4A7 /* ContentViewAulas.swift */; };
 		B6253C9425E5927100D9C153 /* DiaCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = B6253C9325E5927100D9C153 /* DiaCell.swift */; };
 		B6253C9825E5A21300D9C153 /* Extensions.swift in Sources */ = {isa = PBXBuildFile; fileRef = B6253C9725E5A21300D9C153 /* Extensions.swift */; };
 		E20F80D725DEF18000F03F56 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = E20F80D625DEF18000F03F56 /* AppDelegate.swift */; };
 		E20F80D925DEF18000F03F56 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = E20F80D825DEF18000F03F56 /* SceneDelegate.swift */; };
-		E20F80DB25DEF18000F03F56 /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = E20F80DA25DEF18000F03F56 /* ViewController.swift */; };
+		E20F80DB25DEF18000F03F56 /* HomeViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = E20F80DA25DEF18000F03F56 /* HomeViewController.swift */; };
 		E20F80DE25DEF18000F03F56 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = E20F80DC25DEF18000F03F56 /* Main.storyboard */; };
 		E20F80E025DEF18300F03F56 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = E20F80DF25DEF18300F03F56 /* Assets.xcassets */; };
 		E20F80E325DEF18300F03F56 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = E20F80E125DEF18300F03F56 /* LaunchScreen.storyboard */; };
@@ -27,7 +28,8 @@
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
-		9697215325E969AC0016F4A7 /* Model.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Model.swift; sourceTree = "<group>"; };
+		47E9E55A2A4643E5009F49C6 /* Aulas.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Aulas.swift; sourceTree = "<group>"; };
+		9697215325E969AC0016F4A7 /* Curso.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Curso.swift; sourceTree = "<group>"; };
 		9697215725E969D40016F4A7 /* ContentViewCursos.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentViewCursos.swift; sourceTree = "<group>"; };
 		9697215A25E96A910016F4A7 /* ContentViewAulas.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentViewAulas.swift; sourceTree = "<group>"; };
 		B6253C9325E5927100D9C153 /* DiaCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DiaCell.swift; sourceTree = "<group>"; };
@@ -35,7 +37,7 @@
 		E20F80D325DEF18000F03F56 /* MeusHorarios.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MeusHorarios.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		E20F80D625DEF18000F03F56 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
 		E20F80D825DEF18000F03F56 /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
-		E20F80DA25DEF18000F03F56 /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; usesTabs = 0; };
+		E20F80DA25DEF18000F03F56 /* HomeViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeViewController.swift; sourceTree = "<group>"; usesTabs = 0; };
 		E20F80DD25DEF18000F03F56 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
 		E20F80DF25DEF18300F03F56 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		E20F80E225DEF18300F03F56 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
@@ -59,14 +61,31 @@
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
-		9697215225E969A00016F4A7 /* API */ = {
+		47E9E5582A46433A009F49C6 /* View */ = {
 			isa = PBXGroup;
 			children = (
-				9697215325E969AC0016F4A7 /* Model.swift */,
+				E23A587F25E97865000C9E49 /* Cadastro */,
+				E23A588125E9789B000C9E49 /* Home */,
+			);
+			path = View;
+			sourceTree = "<group>";
+		};
+		47E9E5592A464342009F49C6 /* Model */ = {
+			isa = PBXGroup;
+			children = (
+				9697215325E969AC0016F4A7 /* Curso.swift */,
+				47E9E55A2A4643E5009F49C6 /* Aulas.swift */,
+			);
+			path = Model;
+			sourceTree = "<group>";
+		};
+		9697215225E969A00016F4A7 /* Service */ = {
+			isa = PBXGroup;
+			children = (
 				9697215725E969D40016F4A7 /* ContentViewCursos.swift */,
 				9697215A25E96A910016F4A7 /* ContentViewAulas.swift */,
 			);
-			path = API;
+			path = Service;
 			sourceTree = "<group>";
 		};
 		E20F80CA25DEF18000F03F56 = {
@@ -88,11 +107,11 @@
 		E20F80D525DEF18000F03F56 /* MeusHorarios */ = {
 			isa = PBXGroup;
 			children = (
-				9697215225E969A00016F4A7 /* API */,
-				E23A588025E9787C000C9E49 /* Delegates */,
-				E23A587D25E9783E000C9E49 /* Extensions */,
-				E23A587F25E97865000C9E49 /* Cadastro */,
-				E23A588125E9789B000C9E49 /* Main */,
+				E23A588025E9787C000C9E49 /* Delegate */,
+				E23A587D25E9783E000C9E49 /* Extension */,
+				47E9E5592A464342009F49C6 /* Model */,
+				47E9E5582A46433A009F49C6 /* View */,
+				9697215225E969A00016F4A7 /* Service */,
 				E20F80DC25DEF18000F03F56 /* Main.storyboard */,
 				E20F80DF25DEF18300F03F56 /* Assets.xcassets */,
 				E20F80E125DEF18300F03F56 /* LaunchScreen.storyboard */,
@@ -101,14 +120,14 @@
 			path = MeusHorarios;
 			sourceTree = "<group>";
 		};
-		E23A587D25E9783E000C9E49 /* Extensions */ = {
+		E23A587D25E9783E000C9E49 /* Extension */ = {
 			isa = PBXGroup;
 			children = (
 				B6253C9725E5A21300D9C153 /* Extensions.swift */,
 				E23A586B25E6EA80000C9E49 /* UIColor+Hex.swift */,
 				E2FEA4CC25E5966F00F48399 /* UserDefaults+SafeAccess.swift */,
 			);
-			path = Extensions;
+			path = Extension;
 			sourceTree = "<group>";
 		};
 		E23A587F25E97865000C9E49 /* Cadastro */ = {
@@ -121,23 +140,23 @@
 			path = Cadastro;
 			sourceTree = "<group>";
 		};
-		E23A588025E9787C000C9E49 /* Delegates */ = {
+		E23A588025E9787C000C9E49 /* Delegate */ = {
 			isa = PBXGroup;
 			children = (
 				E20F80D625DEF18000F03F56 /* AppDelegate.swift */,
 				E20F80D825DEF18000F03F56 /* SceneDelegate.swift */,
 			);
-			path = Delegates;
+			path = Delegate;
 			sourceTree = "<group>";
 		};
-		E23A588125E9789B000C9E49 /* Main */ = {
+		E23A588125E9789B000C9E49 /* Home */ = {
 			isa = PBXGroup;
 			children = (
 				E2CB9FA225E4447E007FBDF6 /* AulaCell.swift */,
 				B6253C9325E5927100D9C153 /* DiaCell.swift */,
-				E20F80DA25DEF18000F03F56 /* ViewController.swift */,
+				E20F80DA25DEF18000F03F56 /* HomeViewController.swift */,
 			);
-			path = Main;
+			path = Home;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -213,16 +232,17 @@
 				B6253C9425E5927100D9C153 /* DiaCell.swift in Sources */,
 				E2FEA4D625E59CF700F48399 /* SelectViewController.swift in Sources */,
 				E2FEA4CA25E5949A00F48399 /* RegisterViewController.swift in Sources */,
-				E20F80DB25DEF18000F03F56 /* ViewController.swift in Sources */,
+				E20F80DB25DEF18000F03F56 /* HomeViewController.swift in Sources */,
 				9697215825E969D40016F4A7 /* ContentViewCursos.swift in Sources */,
 				E2CB9FA325E4447E007FBDF6 /* AulaCell.swift in Sources */,
-				9697215425E969AC0016F4A7 /* Model.swift in Sources */,
+				9697215425E969AC0016F4A7 /* Curso.swift in Sources */,
 				9697215B25E96A910016F4A7 /* ContentViewAulas.swift in Sources */,
 				B6253C9825E5A21300D9C153 /* Extensions.swift in Sources */,
 				E20F80D725DEF18000F03F56 /* AppDelegate.swift in Sources */,
 				E2FEA4CD25E5966F00F48399 /* UserDefaults+SafeAccess.swift in Sources */,
 				E20F80D925DEF18000F03F56 /* SceneDelegate.swift in Sources */,
 				E2FEA4D925E59D9400F48399 /* WrapperViewController.swift in Sources */,
+				47E9E55B2A4643E5009F49C6 /* Aulas.swift in Sources */,
 				E23A586C25E6EA80000C9E49 /* UIColor+Hex.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
