@@ -1,22 +1,11 @@
 //
-//  Model.swift
-//  MeuHorario
+//  Aulas.swift
+//  MeusHorarios
 //
-//  Created by Beatriz Gomes on 25/02/21.
+//  Created by Nishi on 23/06/23.
 //
 
 import Foundation
-
-// MARK: - Response Cursos
-struct Response: Codable {
-    let response: String
-    let cursos: [Curso]
-}
-
-// MARK: - Curso
-struct Curso: Codable {
-    let id, nome: String
-}
 
 // MARK: - Response Aulas
 struct Aulas: Codable {
