@@ -8,6 +8,7 @@
 
 /* Begin PBXBuildFile section */
 		47E9E55B2A4643E5009F49C6 /* Aulas.swift in Sources */ = {isa = PBXBuildFile; fileRef = 47E9E55A2A4643E5009F49C6 /* Aulas.swift */; };
+		47E9E5632A464785009F49C6 /* MeusHorariosTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 47E9E5622A464785009F49C6 /* MeusHorariosTests.swift */; };
 		9697215425E969AC0016F4A7 /* Curso.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9697215325E969AC0016F4A7 /* Curso.swift */; };
 		9697215825E969D40016F4A7 /* ContentViewCursos.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9697215725E969D40016F4A7 /* ContentViewCursos.swift */; };
 		9697215B25E96A910016F4A7 /* ContentViewAulas.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9697215A25E96A910016F4A7 /* ContentViewAulas.swift */; };
@@ -27,8 +28,20 @@
 		E2FEA4D925E59D9400F48399 /* WrapperViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = E2FEA4D825E59D9400F48399 /* WrapperViewController.swift */; };
 /* End PBXBuildFile section */
 
+/* Begin PBXContainerItemProxy section */
+		47E9E5642A464785009F49C6 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = E20F80CB25DEF18000F03F56 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = E20F80D225DEF18000F03F56;
+			remoteInfo = MeusHorarios;
+		};
+/* End PBXContainerItemProxy section */
+
 /* Begin PBXFileReference section */
 		47E9E55A2A4643E5009F49C6 /* Aulas.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Aulas.swift; sourceTree = "<group>"; };
+		47E9E5602A464785009F49C6 /* MeusHorariosTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = MeusHorariosTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		47E9E5622A464785009F49C6 /* MeusHorariosTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MeusHorariosTests.swift; sourceTree = "<group>"; };
 		9697215325E969AC0016F4A7 /* Curso.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Curso.swift; sourceTree = "<group>"; };
 		9697215725E969D40016F4A7 /* ContentViewCursos.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentViewCursos.swift; sourceTree = "<group>"; };
 		9697215A25E96A910016F4A7 /* ContentViewAulas.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentViewAulas.swift; sourceTree = "<group>"; };
@@ -51,6 +64,13 @@
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
+		47E9E55D2A464785009F49C6 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		E20F80D025DEF18000F03F56 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
@@ -79,6 +99,14 @@
 			path = Model;
 			sourceTree = "<group>";
 		};
+		47E9E5612A464785009F49C6 /* MeusHorariosTests */ = {
+			isa = PBXGroup;
+			children = (
+				47E9E5622A464785009F49C6 /* MeusHorariosTests.swift */,
+			);
+			path = MeusHorariosTests;
+			sourceTree = "<group>";
+		};
 		9697215225E969A00016F4A7 /* Service */ = {
 			isa = PBXGroup;
 			children = (
@@ -92,6 +120,7 @@
 			isa = PBXGroup;
 			children = (
 				E20F80D525DEF18000F03F56 /* MeusHorarios */,
+				47E9E5612A464785009F49C6 /* MeusHorariosTests */,
 				E20F80D425DEF18000F03F56 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -100,6 +129,7 @@
 			isa = PBXGroup;
 			children = (
 				E20F80D325DEF18000F03F56 /* MeusHorarios.app */,
+				47E9E5602A464785009F49C6 /* MeusHorariosTests.xctest */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -162,6 +192,24 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
+		47E9E55F2A464785009F49C6 /* MeusHorariosTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 47E9E5682A464785009F49C6 /* Build configuration list for PBXNativeTarget "MeusHorariosTests" */;
+			buildPhases = (
+				47E9E55C2A464785009F49C6 /* Sources */,
+				47E9E55D2A464785009F49C6 /* Frameworks */,
+				47E9E55E2A464785009F49C6 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				47E9E5652A464785009F49C6 /* PBXTargetDependency */,
+			);
+			name = MeusHorariosTests;
+			productName = MeusHorariosTests;
+			productReference = 47E9E5602A464785009F49C6 /* MeusHorariosTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
 		E20F80D225DEF18000F03F56 /* MeusHorarios */ = {
 			isa = PBXNativeTarget;
 			buildConfigurationList = E20F80E725DEF18300F03F56 /* Build configuration list for PBXNativeTarget "MeusHorarios" */;
@@ -185,9 +233,13 @@
 		E20F80CB25DEF18000F03F56 /* Project object */ = {
 			isa = PBXProject;
 			attributes = {
-				LastSwiftUpdateCheck = 1220;
+				LastSwiftUpdateCheck = 1420;
 				LastUpgradeCheck = 1220;
 				TargetAttributes = {
+					47E9E55F2A464785009F49C6 = {
+						CreatedOnToolsVersion = 14.2;
+						TestTargetID = E20F80D225DEF18000F03F56;
+					};
 					E20F80D225DEF18000F03F56 = {
 						CreatedOnToolsVersion = 12.2;
 					};
@@ -207,11 +259,19 @@
 			projectRoot = "";
 			targets = (
 				E20F80D225DEF18000F03F56 /* MeusHorarios */,
+				47E9E55F2A464785009F49C6 /* MeusHorariosTests */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
+		47E9E55E2A464785009F49C6 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		E20F80D125DEF18000F03F56 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
@@ -225,6 +285,14 @@
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
+		47E9E55C2A464785009F49C6 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				47E9E5632A464785009F49C6 /* MeusHorariosTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		E20F80CF25DEF18000F03F56 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
@@ -249,6 +317,14 @@
 		};
 /* End PBXSourcesBuildPhase section */
 
+/* Begin PBXTargetDependency section */
+		47E9E5652A464785009F49C6 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = E20F80D225DEF18000F03F56 /* MeusHorarios */;
+			targetProxy = 47E9E5642A464785009F49C6 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
 /* Begin PBXVariantGroup section */
 		E20F80DC25DEF18000F03F56 /* Main.storyboard */ = {
 			isa = PBXVariantGroup;
@@ -269,6 +345,46 @@
 /* End PBXVariantGroup section */
 
 /* Begin XCBuildConfiguration section */
+		47E9E5662A464785009F49C6 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 92FPV96TF2;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = pm.nishino.MeusHorariosTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/MeusHorarios.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/MeusHorarios";
+			};
+			name = Debug;
+		};
+		47E9E5672A464785009F49C6 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 92FPV96TF2;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = pm.nishino.MeusHorariosTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/MeusHorarios.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/MeusHorarios";
+			};
+			name = Release;
+		};
 		E20F80E525DEF18300F03F56 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
@@ -430,6 +546,15 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
+		47E9E5682A464785009F49C6 /* Build configuration list for PBXNativeTarget "MeusHorariosTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				47E9E5662A464785009F49C6 /* Debug */,
+				47E9E5672A464785009F49C6 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
 		E20F80CE25DEF18000F03F56 /* Build configuration list for PBXProject "MeusHorarios" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
