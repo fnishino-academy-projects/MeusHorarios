@@ -8,7 +8,7 @@
 import Foundation
 
 // MARK: - Response Cursos
-struct Response: Codable {
+struct Cursos: Codable {
     let response: String
     let cursos: [Curso]
 }

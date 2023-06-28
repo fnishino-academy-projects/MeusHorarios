@@ -8,9 +8,7 @@
 import UIKit
 
 class ViewController: UIViewController, UICollectionViewDataSource, UICollectionViewDelegateFlowLayout {
-    
-    private let fetchUtility = ContentViewCursos()
-    
+    private let service : SenacServiceBase = SenacService()
     private var myCollectionView : UICollectionView!
     
     //MARK: AulasDidSet
@@ -104,17 +102,23 @@ class ViewController: UIViewController, UICollectionViewDataSource, UICollection
         super.viewWillAppear(animated)
         
         if UserDefaults.arrayTuplas == nil {
-            fetchUtility.loadDataHorario(courseId: UserDefaults.courseId ?? "1") { horariosArray in
-                var horarios = [Horario]()
-                horariosArray.forEach { horario in
-                    let str = UserDefaults.semester
-                    var auxStr = str
-                    auxStr?.replaceSubrange((str?.firstIndex(of: "S"))!...(str?.index((str?.firstIndex(of: "S"))!, offsetBy: 8))!, with: "Sem ")
-                    if horario.semestre == auxStr {
-                        horarios.append(horario)
-                    }
+            Task {
+                let result = await service.getAulas(curso: UserDefaults.courseId ?? "1")
+                switch result {
+                case .success(let aulas):
+                    var horarios = [Horario]()
+                    aulas.horarios.forEach { horario in
+                            let str = UserDefaults.semester
+                            var auxStr = str
+                            auxStr?.replaceSubrange((str?.firstIndex(of: "S"))!...(str?.index((str?.firstIndex(of: "S"))!, offsetBy: 8))!, with: "Sem ")
+                            if horario.semestre == auxStr {
+                                horarios.append(horario)
+                            }
+                        }
+                    self.aulasFull = horarios
+                case .failure(let error):
+                    fatalError(error.customMessage)
                 }
-                self.aulasFull = horarios
             }
         }
         else {

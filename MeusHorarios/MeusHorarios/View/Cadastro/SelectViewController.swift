@@ -6,6 +6,7 @@
 //
 
 import UIKit
+import Combine
 
 enum ContentType : Int {
     case courses
@@ -23,7 +24,7 @@ class SelectViewController : UIViewController, UITableViewDataSource, UITableVie
     private let myTableView = UITableView()
     private let mySearchBar = UISearchBar()
     private let defaultTableCellHeight : CGFloat = 44.0
-    private let fetchUtility = ContentViewCursos()
+    private let service : SenacServiceBase = SenacService()
     private var cursos = [Curso]() {
         didSet {
             DispatchQueue.main.async {
@@ -84,38 +85,46 @@ class SelectViewController : UIViewController, UITableViewDataSource, UITableVie
     
     //MARK: ViewWillAppear
     
+    
     override func viewWillAppear(_ animated: Bool) {
         
         self.navigationController?.navigationBar.topItem?.title = self.tableCategory == .courses ? "Cursos" : "Semestres"
         self.navigationController?.navigationBar.isHidden = false
         
         if tableCategory == .courses {
-            fetchUtility.loadDataCursos { cursosArray in
-                self.cursos = cursosArray
+            Task {
+                let result = await service.getCursos()
+                switch result {
+                case .success(let cursos):
+                    self.cursos = cursos.cursos
+                case .failure(let error):
+                    fatalError(error.customMessage)
+                }
             }
         }
         else {
-            fetchUtility.loadDataHorario(courseId: delegate?.chosenCourse?.id ?? "1") { horariosArray in
-                
-                var auxSet = Set<String>()
-                horariosArray.forEach { horario in
-                    auxSet.insert(horario.semestre)
+            Task {
+                let result = await service.getAulas(curso: delegate?.chosenCourse?.id ?? "1")
+                switch result {
+                case .success(let aulas):
+                    var auxSet = Set<String>()
+                    aulas.horarios.forEach{auxSet.insert($0.semestre)}
+                    self.horarios = auxSet.compactMap({$0}).sorted(by: {
+                        (n1:String, n2:String) -> Bool in {
+                            if (n1.hasPrefix("10") && n2.hasPrefix("10")) || (!n1.hasPrefix("10") && !n2.hasPrefix("10")) {
+                                return n1 < n2
+                            }
+                            else if n1.hasPrefix("10"){
+                                return false
+                            }
+                            else {
+                                return true
+                            }
+                        }()
+                    })
+                case .failure(let error):
+                    fatalError(error.customMessage)
                 }
-                self.horarios = auxSet.compactMap({$0}).sorted(by: {
-                    (n1:String, n2:String) -> Bool in {
-                        print(n1, n2)
-                        if (n1.hasPrefix("10") && n2.hasPrefix("10")) || (!n1.hasPrefix("10") && !n2.hasPrefix("10")) {
-                            return n1 < n2
-                        }
-                        else if n1.hasPrefix("10"){
-                            return false
-                        }
-                        else {
-                            return true
-                        }
-                    }()
-                })
-                
             }
         }
     }
