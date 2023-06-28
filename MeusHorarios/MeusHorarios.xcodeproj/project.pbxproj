@@ -9,9 +9,13 @@
 /* Begin PBXBuildFile section */
 		47E9E55B2A4643E5009F49C6 /* Aulas.swift in Sources */ = {isa = PBXBuildFile; fileRef = 47E9E55A2A4643E5009F49C6 /* Aulas.swift */; };
 		47E9E5632A464785009F49C6 /* MeusHorariosTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 47E9E5622A464785009F49C6 /* MeusHorariosTests.swift */; };
+		47E9E56A2A4648C1009F49C6 /* HTTPClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 47E9E5692A4648C1009F49C6 /* HTTPClient.swift */; };
+		47F799362A4B7D3A00662E4F /* HTTPEndpoint.swift in Sources */ = {isa = PBXBuildFile; fileRef = 47F799352A4B7D3A00662E4F /* HTTPEndpoint.swift */; };
+		47F799392A4CDC5D00662E4F /* HTTPMethod.swift in Sources */ = {isa = PBXBuildFile; fileRef = 47F799382A4CDC5D00662E4F /* HTTPMethod.swift */; };
+		47F7993B2A4CDC6300662E4F /* HTTPRequestError.swift in Sources */ = {isa = PBXBuildFile; fileRef = 47F7993A2A4CDC6300662E4F /* HTTPRequestError.swift */; };
+		47F7993D2A4CDCE100662E4F /* SenacEndpoint.swift in Sources */ = {isa = PBXBuildFile; fileRef = 47F7993C2A4CDCE100662E4F /* SenacEndpoint.swift */; };
+		47F799402A4CDF3700662E4F /* HorarioService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 47F7993F2A4CDF3700662E4F /* HorarioService.swift */; };
 		9697215425E969AC0016F4A7 /* Curso.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9697215325E969AC0016F4A7 /* Curso.swift */; };
-		9697215825E969D40016F4A7 /* ContentViewCursos.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9697215725E969D40016F4A7 /* ContentViewCursos.swift */; };
-		9697215B25E96A910016F4A7 /* ContentViewAulas.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9697215A25E96A910016F4A7 /* ContentViewAulas.swift */; };
 		B6253C9425E5927100D9C153 /* DiaCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = B6253C9325E5927100D9C153 /* DiaCell.swift */; };
 		B6253C9825E5A21300D9C153 /* Extensions.swift in Sources */ = {isa = PBXBuildFile; fileRef = B6253C9725E5A21300D9C153 /* Extensions.swift */; };
 		E20F80D725DEF18000F03F56 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = E20F80D625DEF18000F03F56 /* AppDelegate.swift */; };
@@ -42,9 +46,13 @@
 		47E9E55A2A4643E5009F49C6 /* Aulas.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Aulas.swift; sourceTree = "<group>"; };
 		47E9E5602A464785009F49C6 /* MeusHorariosTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = MeusHorariosTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		47E9E5622A464785009F49C6 /* MeusHorariosTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MeusHorariosTests.swift; sourceTree = "<group>"; };
+		47E9E5692A4648C1009F49C6 /* HTTPClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HTTPClient.swift; sourceTree = "<group>"; };
+		47F799352A4B7D3A00662E4F /* HTTPEndpoint.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HTTPEndpoint.swift; sourceTree = "<group>"; };
+		47F799382A4CDC5D00662E4F /* HTTPMethod.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HTTPMethod.swift; sourceTree = "<group>"; };
+		47F7993A2A4CDC6300662E4F /* HTTPRequestError.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HTTPRequestError.swift; sourceTree = "<group>"; };
+		47F7993C2A4CDCE100662E4F /* SenacEndpoint.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SenacEndpoint.swift; sourceTree = "<group>"; };
+		47F7993F2A4CDF3700662E4F /* HorarioService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HorarioService.swift; sourceTree = "<group>"; };
 		9697215325E969AC0016F4A7 /* Curso.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Curso.swift; sourceTree = "<group>"; };
-		9697215725E969D40016F4A7 /* ContentViewCursos.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentViewCursos.swift; sourceTree = "<group>"; };
-		9697215A25E96A910016F4A7 /* ContentViewAulas.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentViewAulas.swift; sourceTree = "<group>"; };
 		B6253C9325E5927100D9C153 /* DiaCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DiaCell.swift; sourceTree = "<group>"; };
 		B6253C9725E5A21300D9C153 /* Extensions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Extensions.swift; sourceTree = "<group>"; };
 		E20F80D325DEF18000F03F56 /* MeusHorarios.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MeusHorarios.app; sourceTree = BUILT_PRODUCTS_DIR; };
@@ -107,13 +115,41 @@
 			path = MeusHorariosTests;
 			sourceTree = "<group>";
 		};
-		9697215225E969A00016F4A7 /* Service */ = {
+		47F799372A4CDBF000662E4F /* Service */ = {
 			isa = PBXGroup;
 			children = (
-				9697215725E969D40016F4A7 /* ContentViewCursos.swift */,
-				9697215A25E96A910016F4A7 /* ContentViewAulas.swift */,
+				47F7993F2A4CDF3700662E4F /* HorarioService.swift */,
 			);
 			path = Service;
+			sourceTree = "<group>";
+		};
+		47F7993E2A4CDCF900662E4F /* Endpoint */ = {
+			isa = PBXGroup;
+			children = (
+				47F7993C2A4CDCE100662E4F /* SenacEndpoint.swift */,
+			);
+			path = Endpoint;
+			sourceTree = "<group>";
+		};
+		47F799412A4CDF4C00662E4F /* Base */ = {
+			isa = PBXGroup;
+			children = (
+				47F799352A4B7D3A00662E4F /* HTTPEndpoint.swift */,
+				47E9E5692A4648C1009F49C6 /* HTTPClient.swift */,
+				47F799382A4CDC5D00662E4F /* HTTPMethod.swift */,
+				47F7993A2A4CDC6300662E4F /* HTTPRequestError.swift */,
+			);
+			path = Base;
+			sourceTree = "<group>";
+		};
+		9697215225E969A00016F4A7 /* Network */ = {
+			isa = PBXGroup;
+			children = (
+				47F799412A4CDF4C00662E4F /* Base */,
+				47F7993E2A4CDCF900662E4F /* Endpoint */,
+				47F799372A4CDBF000662E4F /* Service */,
+			);
+			path = Network;
 			sourceTree = "<group>";
 		};
 		E20F80CA25DEF18000F03F56 = {
@@ -141,7 +177,7 @@
 				E23A587D25E9783E000C9E49 /* Extension */,
 				47E9E5592A464342009F49C6 /* Model */,
 				47E9E5582A46433A009F49C6 /* View */,
-				9697215225E969A00016F4A7 /* Service */,
+				9697215225E969A00016F4A7 /* Network */,
 				E20F80DC25DEF18000F03F56 /* Main.storyboard */,
 				E20F80DF25DEF18300F03F56 /* Assets.xcassets */,
 				E20F80E125DEF18300F03F56 /* LaunchScreen.storyboard */,
@@ -301,16 +337,20 @@
 				E2FEA4D625E59CF700F48399 /* SelectViewController.swift in Sources */,
 				E2FEA4CA25E5949A00F48399 /* RegisterViewController.swift in Sources */,
 				E20F80DB25DEF18000F03F56 /* HomeViewController.swift in Sources */,
-				9697215825E969D40016F4A7 /* ContentViewCursos.swift in Sources */,
 				E2CB9FA325E4447E007FBDF6 /* AulaCell.swift in Sources */,
 				9697215425E969AC0016F4A7 /* Curso.swift in Sources */,
-				9697215B25E96A910016F4A7 /* ContentViewAulas.swift in Sources */,
 				B6253C9825E5A21300D9C153 /* Extensions.swift in Sources */,
 				E20F80D725DEF18000F03F56 /* AppDelegate.swift in Sources */,
+				47F799402A4CDF3700662E4F /* HorarioService.swift in Sources */,
 				E2FEA4CD25E5966F00F48399 /* UserDefaults+SafeAccess.swift in Sources */,
 				E20F80D925DEF18000F03F56 /* SceneDelegate.swift in Sources */,
 				E2FEA4D925E59D9400F48399 /* WrapperViewController.swift in Sources */,
+				47E9E56A2A4648C1009F49C6 /* HTTPClient.swift in Sources */,
+				47F799392A4CDC5D00662E4F /* HTTPMethod.swift in Sources */,
 				47E9E55B2A4643E5009F49C6 /* Aulas.swift in Sources */,
+				47F799362A4B7D3A00662E4F /* HTTPEndpoint.swift in Sources */,
+				47F7993B2A4CDC6300662E4F /* HTTPRequestError.swift in Sources */,
+				47F7993D2A4CDCE100662E4F /* SenacEndpoint.swift in Sources */,
 				E23A586C25E6EA80000C9E49 /* UIColor+Hex.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
